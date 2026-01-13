@@ -1,0 +1,5 @@
+package com.github.alexsnp1.task_3;
+
+public abstract class Dish {
+    abstract void showDescription();
+}
